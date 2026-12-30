@@ -36,8 +36,9 @@ bash run_all.sh <folder_with_INMET_CSVs> <dados_83361_H_*.csv> <output_folder>
 | 5 | `scripts/tendencias.py` | `resultados/tendencias.json` (Table 3), adjusted daily series, annual means |
 | 6 | `scripts/compara_83361.py` | `resultados/compara_83361.json` (section 3.3) |
 | 7 | `scripts/diferenca_diaria.py` | `diff_daily.parquet` (A901 minus neighbour mean) |
-| 8 | `scripts/anomalia_anual.py` | `resultados/anomalia_anual.csv` |
-| 9 | `scripts/figuras_en.py` | `figuras/Figure1.png` to `Figure3.png` |
+| 8 | `scripts/ciclo_diurno.py` | `resultados/ciclo_diurno_salto.csv` (step by hour of day; section 3.2) |
+| 9 | `scripts/anomalia_anual.py` | `resultados/anomalia_anual.csv` |
+| 10 | `scripts/figuras_en.py` | `figuras/Figure1.png` to `Figure3.png` |
 
 Comments and some variable names in the scripts are in Portuguese.
 
