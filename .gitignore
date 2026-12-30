@@ -1,0 +1,7 @@
+*.parquet
+*.CSV
+*.csv
+!requirements.txt
+resultados/
+figuras/
+__pycache__/
